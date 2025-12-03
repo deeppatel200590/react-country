@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 million",
+    "interestingFact": "Japan has more than 6,800 islands and Tokyo is the most populated city in the world."
+  },
+  {
+    "id": 2,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFact": "Australia is home to more kangaroos than humans."
+  },
+  {
+    "id": 3,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "39 million",
+    "interestingFact": "Canada has the largest coastline in the world and more lakes than any other country combined."
+  },
+  {
+    "id": 4,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "203 million",
+    "interestingFact": "Brazil's Amazon rainforest produces 20% of the world’s oxygen."
+  },
+  {
+    "id": 5,
+    "countryName": "Switzerland",
+    "capital": "Bern",
+    "population": "8.8 million",
+    "interestingFact": "Switzerland has not been in a war since 1815 and has four national languages."
+  },
+  {
+    "id": 6,
+    "countryName": "Iceland",
+    "capital": "Reykjavik",
+    "population": "383,000",
+    "interestingFact": "Iceland uses almost 100% renewable energy and has no mosquitoes."
+  },
+  {
+    "id": 7,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": "51 million",
+    "interestingFact": "South Korea has the fastest average internet speed in the world."
+  },
+  {
+    "id": 8,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.44 billion",
+    "interestingFact": "India is the world’s largest democracy and the country with the largest number of spoken languages."
+  },
+  {
+    "id": 9,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": "114 million",
+    "interestingFact": "Egypt's pyramids are the only surviving ancient wonder of the world."
+  },
+  {
+    "id": 10,
+    "countryName": "New Zealand",
+    "capital": "Wellington",
+    "population": "5.2 million",
+    "interestingFact": "New Zealand has more sheep than people and was the first country where women could vote."
+  }
+]

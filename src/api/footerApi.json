@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "ImBooks",
+    "title": "Online Courses",
+    "detail": "Access thousands of high-quality courses anytime and learn new skills effectively."
+  },
+  {
+    "icon": "IoMdSettings",
+    "title": "Easy Customization",
+    "detail": "Modify features effortlessly with powerful settings designed for flexibility."
+  },
+  {
+    "icon": "🛡️",
+    "title": "Secure Platform",
+    "detail": "Your data is protected with advanced encryption and multi-layer security."
+  },
+  {
+    "icon": "🚀",
+    "title": "Fast Performance",
+    "detail": "Optimized architecture ensures quick load time and smooth functionality."
+  },
+  {
+    "icon": "📞",
+    "title": "24/7 Support",
+    "detail": "Our expert team is available round-the-clock to assist you anytime."
+  },
+  {
+    "icon": "💡",
+    "title": "Smart Suggestions",
+    "detail": "AI-powered recommendations help you choose better learning and business paths."
+  }
+]
